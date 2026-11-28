@@ -119,6 +119,16 @@ export const DAYS: Day[] = [
         place: 'Pastasciutta Roma Prati',
       },
       {
+        time: '14:00',
+        title: 'Necrópolis vaticana: la tumba de San Pedro',
+        detail:
+          'Recomendación de tu madre. Solo si conseguís plaza: grupos de 12 con guía, 1,5 h, bajando hasta la tumba del apóstol bajo el altar. Si os dan esta hora, comed algo rápido antes. Termina dentro de la basílica, así que la visita sigue sin otra cola; la cúpula, solo si llegáis antes de que cierre.',
+        kind: 'visit',
+        place: 'Necropoli Vaticana',
+        ticket: 'scavi',
+        optional: true,
+      },
+      {
         time: '14:30',
         title: 'Basílica de San Pedro',
         detail:
@@ -487,10 +497,10 @@ export const DAYS: Day[] = [
         place: 'Basilica di San Clemente',
       },
       {
-        time: '13:00',
+        time: '12:45',
         title: 'Comida: Ce Stamo a Pensà',
         detail:
-          'Recomendación 100 % de Paula: carbonara y tiramisú. En Monti, a 12 minutos andando de San Clemente y a 8 del Coliseo, de donde sale luego el bus 118. Si está lleno: Trattoria Luzzi, al lado de San Clemente.',
+          'Recomendación 100 % de Paula: carbonara y tiramisú. No reservan: se hace cola (va rápido y suelen invitar a algo mientras esperáis), por eso mejor llegar antes de la 13:00. En Monti, a 12 minutos andando de San Clemente y a 8 del Coliseo, de donde sale luego el bus 118. Si está lleno: Trattoria Luzzi, al lado de San Clemente.',
         kind: 'food',
         place: 'Ce Stamo a Pensà',
         ticket: 'cestamo',

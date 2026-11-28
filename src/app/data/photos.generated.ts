@@ -203,5 +203,11 @@ export const PHOTOS: Record<string, { src: string; author: string; license: stri
     "author": "Livioandronico2013",
     "license": "CC BY-SA 4.0",
     "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Moses_(Rome).jpg"
+  },
+  "Necropoli Vaticana": {
+    "src": "photos/necropoli-vaticana.jpg",
+    "author": "User:Blue_439",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vatican_Necropolis_tomb.jpg"
   }
 };

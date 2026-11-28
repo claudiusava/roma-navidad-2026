@@ -85,10 +85,10 @@ export const TICKETS: Ticket[] = [
   {
     id: 'cestamo',
     name: 'Mesa: Ce Stamo a Pensà (Monti)',
-    when: 'Lun 21 · 13:00',
+    when: 'Lun 21 · 12:45',
     price: '≈ 25 € pp',
-    urgency: 'pronto',
-    deadline: 'Muy popular. Si admiten reserva, reservad; si no, llegad a la hora de apertura.',
+    urgency: 'alli',
+    deadline: 'No reservan: se hace cola. Llegad antes de la 13:00 (la cola avanza rápido).',
     url: 'https://www.google.com/maps/search/?api=1&query=Ce%20Stamo%20a%20Pens%C3%A0%2C%20Via%20Leonina%2081%2C%20Roma',
     urlLabel: 'Maps (teléfono y web)',
     notes: 'Recomendado por Paula. Plan B sin reserva: Trattoria Luzzi, junto a San Clemente.',
@@ -136,6 +136,19 @@ export const TICKETS: Ticket[] = [
     url: 'https://www.google.com/maps/search/?api=1&query=Fontana%20di%20Trevi%2C%20Roma',
     urlLabel: 'Trevi en Maps',
     notes: '',
+  },
+  {
+    id: 'scavi',
+    name: 'Necrópolis vaticana (Scavi): tumba de San Pedro',
+    when: 'Vie 18 · pedid las 14:00 (alternativas: sáb 19 por la tarde o lun 21)',
+    price: '≈ 20 € pp, guía incluida',
+    urgency: 'ya',
+    deadline:
+      'Pedidlo HOY: las plazas suelen agotarse con meses de antelación. Solo en la web oficial: se envía una solicitud con varias fechas, os contestan por email con la hora y un enlace de pago.',
+    url: 'https://www.basilicasanpietro.va/it/products/la-necropoli',
+    urlLabel: 'Solicitud oficial',
+    notes:
+      'Pedid la visita en español. Grupos de 12, 1,5 h. No reembolsable. Desconfiad de reventas: la oficial solo se pide ahí. Si no hay plaza, no pasa nada: las Grutas Vaticanas (gratis, dentro de la basílica) enseñan las tumbas de los papas.',
   },
   {
     id: 'cupula',
