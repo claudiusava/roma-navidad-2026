@@ -46,6 +46,7 @@ export const DAYS: Day[] = [
     route: [
       'Pantheon Roma',
       'San Luigi dei Francesi',
+      "Chiesa di Sant'Ignazio di Loyola",
       'Fontana di Trevi',
       'Piazza San Pietro',
       'Cupola di San Pietro',
@@ -73,16 +74,24 @@ export const DAYS: Day[] = [
         ticket: 'pantheon',
       },
       {
-        time: '09:45',
+        time: '09:40',
         title: 'Caravaggios gratis en San Luigi dei Francesi',
         detail: 'Tres Caravaggio en la última capilla a la izquierda. Echad una moneda para encender la luz.',
         kind: 'visit',
         place: 'San Luigi dei Francesi',
       },
       {
-        time: '10:15',
+        time: '10:00',
+        title: 'Sant’Ignazio: el techo que engaña',
+        detail:
+          'Recomendación de Paula. A 5 minutos de San Luigi. Poneos sobre el disco de mármol del centro de la nave y mirad arriba: la bóveda pintada parece abrirse al cielo, y la cúpula es falsa, pintada sobre plano. Gratis, 15 minutos.',
+        kind: 'visit',
+        place: "Chiesa di Sant'Ignazio di Loyola",
+      },
+      {
+        time: '10:18',
         title: 'Hacia Trevi, al punto de encuentro',
-        detail: 'Unos 10 minutos andando. Llegad 10 minutos antes.',
+        detail: 'Unos 8 minutos andando. Llegad un poco antes.',
         kind: 'move',
       },
       {
@@ -304,6 +313,7 @@ export const DAYS: Day[] = [
     summary:
       'Coliseo, Foro y Palatino por la mañana; Campidoglio, Ghetto, la Boca de la Verdad, el atardecer en el Aventino y cena en Testaccio.',
     route: [
+      'Basilica di San Pietro in Vincoli',
       'Colosseo',
       'Foro Romano',
       'Piazza del Campidoglio',
@@ -316,12 +326,20 @@ export const DAYS: Day[] = [
     travelMode: 'walking',
     steps: [
       {
-        time: '07:45',
+        time: '07:30',
         title: 'Desayuno en Monti',
         detail:
           'Dentro del recinto del Coliseo casi no hay comida. Un buen desayuno de barra en Monti, a 10 minutos: Panella (horno histórico en Via Merulana) o cualquier bar de Via Cavour. Comprad agua y algo de picar para el Foro.',
         kind: 'food',
         place: 'Panella Roma',
+      },
+      {
+        time: '08:10',
+        title: 'El Moisés de Miguel Ángel',
+        detail:
+          'San Pietro in Vincoli, a 10 minutos de Panella y a 7 del Coliseo. Abre hacia las 8:00 y a esa hora casi no hay nadie. Gratis (una moneda enciende la luz del Moisés). 20 minutos.',
+        kind: 'visit',
+        place: 'Basilica di San Pietro in Vincoli',
       },
       {
         time: '08:40',
@@ -430,7 +448,7 @@ export const DAYS: Day[] = [
       'Basilica di Santa Maria Maggiore',
       'Arcibasilica di San Giovanni in Laterano',
       'Basilica di San Clemente',
-      'Trattoria Luzzi Roma',
+      'Ce Stamo a Pensà',
       'Catacombe di San Callisto',
       'Via Appia Antica',
     ],
@@ -470,10 +488,12 @@ export const DAYS: Day[] = [
       },
       {
         time: '13:00',
-        title: 'Comida en Trattoria Luzzi',
-        detail: 'Al lado de San Clemente. Barata, romana y con mucho ambiente.',
+        title: 'Comida: Ce Stamo a Pensà',
+        detail:
+          'Recomendación 100 % de Paula: carbonara y tiramisú. En Monti, a 12 minutos andando de San Clemente y a 8 del Coliseo, de donde sale luego el bus 118. Si está lleno: Trattoria Luzzi, al lado de San Clemente.',
         kind: 'food',
-        place: 'Trattoria Luzzi Roma',
+        place: 'Ce Stamo a Pensà',
+        ticket: 'cestamo',
       },
       {
         time: '14:15',

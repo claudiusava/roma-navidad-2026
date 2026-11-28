@@ -555,4 +555,39 @@ export const AUDIO: Record<string, AudioGuide> = {
       },
     ],
   },
+  "Chiesa di Sant'Ignazio di Loyola": {
+    title: 'Sant’Ignazio',
+    chapters: [
+      {
+        title: 'La iglesia de los jesuitas',
+        text:
+          'Esta iglesia se levantó a partir de mil seiscientos veintiséis, pocos años después de que la Iglesia hiciera santo a Ignacio de Loyola, el soldado vasco que fundó la Compañía de Jesús. Era la iglesia del Colegio Romano, la gran universidad de los jesuitas, que está justo al lado. Por eso es tan enorme y tan luminosa: estaba pensada para impresionar a estudiantes llegados de toda Europa. La plaza que tenéis detrás también merece una mirada al salir. Parece un pequeño decorado de teatro, con edificios curvos que se encajan como piezas.',
+      },
+      {
+        title: 'El techo que engaña al ojo',
+        text:
+          'Buscad en el centro de la nave un disco de mármol amarillo en el suelo. Poneos encima y levantad la vista. Lo que parece una arquitectura altísima, con columnas y arcos que siguen subiendo hacia el cielo, está pintado sobre una bóveda casi plana. Lo hizo Andrea Pozzo, un hermano jesuita, entre mil seiscientos ochenta y cinco y mil seiscientos noventa y cuatro. En el centro, san Ignacio sube hacia la luz. En las cuatro esquinas están los continentes conocidos entonces: Europa, Asia, África y América, montadas cada una en su animal. Es un mensaje claro: los jesuitas llevaban su fe a todo el mundo. Ahora salid del disco y caminad unos pasos. Veréis cómo las columnas se tuercen y la ilusión se rompe. Solo funciona desde ese punto exacto.',
+      },
+      {
+        title: 'La cúpula que no existe',
+        text:
+          'Caminad hacia el altar y buscad un segundo disco en el suelo. Desde ahí mirad hacia el crucero. Veréis una cúpula con su linterna, sus ventanas y sus sombras. No existe. La cúpula de verdad nunca se construyó: se acabó el dinero, y además los vecinos protestaron porque les iba a quitar la luz. La solución de Pozzo fue pintar una cúpula falsa sobre un lienzo redondo y plano de unos diecisiete metros. Seguid andando hacia el altar y mirad otra vez: la cúpula se deforma y se ve que es un cuadro. Es uno de los trucos ópticos más famosos del arte barroco, y está en una iglesia por la que muchos turistas pasan de largo.',
+      },
+    ],
+  },
+  'Basilica di San Pietro in Vincoli': {
+    title: 'San Pietro in Vincoli',
+    chapters: [
+      {
+        title: 'Las cadenas de San Pedro',
+        text:
+          'El nombre de esta iglesia significa San Pedro encadenado. Se construyó en el siglo quinto para guardar las cadenas con las que, según la tradición, ataron al apóstol Pedro. Unas venían de Jerusalén y otras de la cárcel de Roma. Cuenta la leyenda que, al juntarlas, se soldaron solas en una sola cadena. Las podéis ver en una urna de cristal bajo el altar mayor. Pero casi nadie viene por las cadenas. Mirad a la derecha del altar: ahí está la razón de que esta iglesia sea famosa en todo el mundo.',
+      },
+      {
+        title: 'El Moisés de Miguel Ángel',
+        text:
+          'Esta escultura es parte de la tumba que el papa Julio segundo encargó a Miguel Ángel en mil quinientos cinco. El proyecto era gigantesco, con unas cuarenta estatuas, y debía ir en San Pedro. Pero el papa cambió de planes, murió, y sus herederos fueron recortando la obra durante cuarenta años. Miguel Ángel lo llamó la tragedia de la sepultura. Al final quedó esto, y el papa ni siquiera está enterrado aquí. Fijaos en Moisés. Acaba de bajar del monte con las tablas de la ley y ve a su pueblo adorando al becerro de oro. Está a punto de levantarse, furioso. Mirad las venas del brazo, la tensión de la pierna, los dedos enredados en la barba. Los cuernos vienen de una traducción antigua de la Biblia, que confundió la palabra rayos de luz con cuernos. Cuenta la leyenda que, al terminarlo, Miguel Ángel le dio un golpe en la rodilla y le dijo: ¿por qué no hablas? A los lados, Lía y Raquel, las dos esposas de Jacob, también de su mano.',
+      },
+    ],
+  },
 };

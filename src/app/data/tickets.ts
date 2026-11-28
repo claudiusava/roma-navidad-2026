@@ -83,6 +83,17 @@ export const TICKETS: Ticket[] = [
     notes: 'Si no hay mesa: Trattoria Luzzi, sin reserva.',
   },
   {
+    id: 'cestamo',
+    name: 'Mesa: Ce Stamo a Pensà (Monti)',
+    when: 'Lun 21 · 13:00',
+    price: '≈ 25 € pp',
+    urgency: 'pronto',
+    deadline: 'Muy popular. Si admiten reserva, reservad; si no, llegad a la hora de apertura.',
+    url: 'https://www.google.com/maps/search/?api=1&query=Ce%20Stamo%20a%20Pens%C3%A0%2C%20Via%20Leonina%2081%2C%20Roma',
+    urlLabel: 'Maps (teléfono y web)',
+    notes: 'Recomendado por Paula. Plan B sin reserva: Trattoria Luzzi, junto a San Clemente.',
+  },
+  {
     id: 'enzo',
     name: 'Mesa: Da Enzo al 29 (Trastevere)',
     when: 'Sáb 19 · 19:30',

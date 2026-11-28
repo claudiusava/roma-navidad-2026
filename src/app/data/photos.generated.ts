@@ -191,5 +191,17 @@ export const PHOTOS: Record<string, { src: string; author: string; license: stri
     "author": "Portico_Octavia_Rome.jpg: Jensens derivative work: Ptyx (talk)",
     "license": "Public domain",
     "page": "https://commons.wikimedia.org/wiki/File:Portico_Octavia_Rome_2.jpg"
+  },
+  "Chiesa di Sant'Ignazio di Loyola": {
+    "src": "photos/chiesa-di-sant-ignazio-di-loyola.jpg",
+    "author": "Fiat 500e",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Church_of_Sant%27Ignazio_di_Loyola.jpg"
+  },
+  "Basilica di San Pietro in Vincoli": {
+    "src": "photos/basilica-di-san-pietro-in-vincoli.jpg",
+    "author": "Livioandronico2013",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Moses_(Rome).jpg"
   }
 };

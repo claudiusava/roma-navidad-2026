@@ -47,9 +47,7 @@ for g in data:
 
 ts = ('// Generado por tools/make-audio.py — no editar a mano.\n'
       'export interface AudioTrack {\n  file: string;\n  duration: number;\n  starts: number[];\n}\n\n'
-      f'export const AUDIO_MB = {round(total / 1e6)};
-
-'
+      f'export const AUDIO_MB = {round(total / 1e6)};\n\n'
       'export const AUDIO_TRACKS: Record<string, AudioTrack[]> = ' + json.dumps(manifest, ensure_ascii=False) + ';\n')
 (root / 'src' / 'app' / 'data' / 'audio.generated.ts').write_text(ts, encoding='utf-8')
 print(f'total {total / 1e6:.1f} MB')
