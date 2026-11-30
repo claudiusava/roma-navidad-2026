@@ -52,7 +52,7 @@ export const DAYS: Day[] = [
       'Cupola di San Pietro',
       "Castel Sant'Angelo",
       'Piazza Navona',
-      'Armando al Pantheon',
+      'Roscioli Salumeria con Cucina',
       'Fontana di Trevi',
     ],
     travelMode: 'walking',
@@ -164,14 +164,15 @@ export const DAYS: Day[] = [
       },
       {
         time: '19:00',
-        title: 'Cena en Armando al Pantheon',
-        detail: 'Trattoria familiar desde 1961, unos 45–55 € por persona. Mesa de 19:00 a 20:50 (era la única libre). A 5 minutos de Navona.',
+        title: 'Cena especial: Roscioli',
+        detail:
+          'La cena especial del viaje: para muchos, la mejor carbonara de Roma, con quesos, embutidos y vinos de primera. Unos 60–80 € por persona. A 7 minutos de Navona, junto a Campo de’ Fiori. Mesa de las 19:00 (el lunes estaba completo).',
         kind: 'food',
-        place: 'Armando al Pantheon',
-        ticket: 'armando',
+        place: 'Roscioli Salumeria con Cucina',
+        ticket: 'roscioli',
       },
       {
-        time: '21:00',
+        time: '21:15',
         title: 'Helado y Trevi de noche',
         detail:
           'Giolitti, a 3 minutos, y luego Trevi iluminada. Bajar al borde de la fuente para tirar la moneda cuesta 2 €.',
@@ -554,17 +555,16 @@ export const DAYS: Day[] = [
       },
       {
         time: '20:00',
-        title: 'Cena especial: Roscioli',
+        title: 'Última cena, sencilla: Da Francesco',
         detail:
-          'La mejor carbonara de Roma para muchos, con quesos, embutidos y vinos de primera. Unos 70–90 € por persona. Reservad ya.',
+          'Trattoria y pizzería de toda la vida a dos pasos de Navona, sin reserva y sin prisas. Unos 20–25 € por persona. Si hay cola, Supplì o un trapizzino y a pasear.',
         kind: 'food',
-        place: 'Roscioli Salumeria con Cucina',
-        ticket: 'roscioli',
+        place: 'Da Francesco',
       },
       {
-        time: '22:00',
+        time: '21:30',
         title: 'La última moneda en Trevi',
-        detail: 'Unos 15 minutos andando. La tradición dice que si la tiráis de espaldas, volveréis a Roma.',
+        detail: 'Unos 12 minutos andando por el Panteón. Mañana se madruga. La tradición dice que si la tiráis de espaldas, volveréis a Roma.',
         kind: 'xmas',
         place: 'Fontana di Trevi',
       },

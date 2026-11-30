@@ -11,7 +11,6 @@ export const RESTAURANTS: Restaurant[] = [
     reserve: true,
     why: 'Cocina romana clásica muy bien hecha junto al Panteón. La gama media que sí merece la pena.',
     order: 'Pasta all’amatriciana, abbacchio (cordero), alcachofa',
-    day: 'Vie 18 · cena',
     tag: 'merece',
   },
   {
@@ -24,7 +23,7 @@ export const RESTAURANTS: Restaurant[] = [
     reserve: true,
     why: 'La cena especial del viaje: para muchos, la mejor carbonara de Roma, con quesos, embutidos y vinos de primera.',
     order: 'Carbonara, burrata, tabla de embutidos',
-    day: 'Lun 21 · cena',
+    day: 'Vie 18 · cena',
     tag: 'especial',
   },
   {
@@ -178,8 +177,9 @@ export const RESTAURANTS: Restaurant[] = [
     kind: 'Trattoria y pizzería',
     price: '€',
     reserve: false,
-    why: 'Plan B honesto a dos pasos de Navona.',
+    why: 'Trattoria honesta y sin reserva a dos pasos de Navona: la última cena, tranquila.',
     order: 'Pizza o pasta del día',
+    day: 'Lun 21 · cena',
   },
   {
     name: 'Antico Forno Roscioli',
