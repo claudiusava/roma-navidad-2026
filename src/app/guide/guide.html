@@ -52,6 +52,33 @@
   <button type="button" class="btn small" (click)="reset()">Restaurar valores</button>
 </details>
 
+<details class="card fold" [open]="!vault.hasKey()">
+  <summary><h3>🔐 Nuestras reservas</h3></summary>
+  @if (vault.hasKey() && vaultCount() > 0) {
+    <p>✅ Desbloqueadas en este móvil: {{ vaultCount() }} reservas con su código y sus entradas. Aparecen con el botón <strong>🎫 Mi reserva</strong> en el plan y en Entradas.</p>
+    <ul class="audio-list">
+      @for (r of vaultList(); track r.id) {
+        <li>
+          <button type="button" (click)="vault.open.set(r.id)">
+            <span>{{ r.title }}</span>
+            <span class="muted">{{ r.status === 'ok' ? '🎫' : '⏳' }}</span>
+          </button>
+        </li>
+      }
+    </ul>
+    <p><button type="button" class="btn small" (click)="vault.forget()">Olvidar en este móvil</button></p>
+  } @else {
+    <p class="muted">Los códigos y las entradas van cifrados: solo se ven en los móviles donde abráis el enlace secreto que os he pasado. Si lo tenéis copiado, pegadlo aquí:</p>
+    <div class="vault-row">
+      <input #k type="text" placeholder="Pega aquí el enlace de las reservas" autocomplete="off" />
+      <button type="button" class="btn small" (click)="vault.unlock(k.value); k.value = ''">Abrir</button>
+    </div>
+  }
+  @if (vault.error()) {
+    <p class="warn-box">{{ vault.error() }}</p>
+  }
+</details>
+
 <details class="card fold">
   <summary><h3>🎧 Audioguías</h3></summary>
   <p class="muted">Grabadas en MP3: suenan aunque el móvil esté en silencio. Para usarlas sin datos, descargadlas antes con wifi.</p>

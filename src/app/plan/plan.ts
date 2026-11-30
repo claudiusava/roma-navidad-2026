@@ -6,6 +6,7 @@ import { Step, StepKind } from '../data/types';
 import { photosUrl, routeUrl, searchUrl } from '../core/maps';
 import { TripState } from '../core/trip-state';
 import { AudioPlayer } from '../core/audio-player';
+import { Vault } from '../core/vault';
 
 const ICONS: Record<StepKind, string> = {
   visit: '🏛️',
@@ -24,6 +25,7 @@ const ICONS: Record<StepKind, string> = {
 export class Plan {
   protected readonly state = inject(TripState);
   protected readonly audio = inject(AudioPlayer);
+  protected readonly vault = inject(Vault);
   readonly goTickets = output<void>();
 
   protected readonly days = DAYS;
@@ -80,7 +82,7 @@ export class Plan {
   }
 
   protected isBought(id: string): boolean {
-    return this.state.bought().includes(id) || id === 'freetour';
+    return this.state.bought().includes(id) || id === 'freetour' || this.vault.item(id)?.status === 'ok';
   }
 
   protected isDone(i: number): boolean {

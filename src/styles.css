@@ -1272,3 +1272,111 @@ li.hl {
 .segmented button:disabled {
   opacity: 0.6;
 }
+
+/* ---------- Reservas ---------- */
+.reservation-sheet {
+  overflow: hidden;
+}
+
+.res-when {
+  margin: 2px 0 0;
+  font-weight: 600;
+}
+
+.res-body {
+  overflow-y: auto;
+  margin-top: 12px;
+  padding-bottom: 8px;
+}
+
+.res-code {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 12px;
+  margin: 8px 0;
+  border: 2px dashed var(--line);
+  border-radius: 14px;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.res-code strong {
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  word-break: break-all;
+}
+
+.res-code small {
+  color: var(--muted);
+}
+
+.res-lines {
+  margin: 8px 0;
+  padding-left: 18px;
+  line-height: 1.45;
+}
+
+.res-lines li + li {
+  margin-top: 6px;
+}
+
+.res-hint {
+  font-size: 0.85rem;
+}
+
+.ticket-page {
+  display: block;
+  margin: 8px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+
+.ticket-page img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.ticket-page.loading {
+  padding: 40px 12px;
+  text-align: center;
+  color: #666;
+}
+
+.res-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.pill.res {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #3a2a00;
+  font-weight: 700;
+}
+
+.res-btn {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #3a2a00;
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+.vault-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.vault-row input {
+  flex: 1;
+  min-width: 0;
+}

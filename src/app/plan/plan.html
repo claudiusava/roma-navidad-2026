@@ -64,7 +64,9 @@
                 } @else if (s.place) {
                   <a class="pill" [href]="googlePhotos(s.place)" target="_blank" rel="noopener">📷 Fotos ↗</a>
                 }
-                @if (s.ticket) {
+                @if (vault.has(s.ticket)) {
+                  <button type="button" class="pill res" (click)="vault.open.set(s.ticket!)">🎫 Mi reserva</button>
+                } @else if (s.ticket) {
                   <button
                     type="button"
                     class="pill"

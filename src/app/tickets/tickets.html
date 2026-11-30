@@ -26,6 +26,9 @@
       @if (t.notes) {
         <p class="muted">{{ t.notes }}</p>
       }
+      @if (vault.has(t.id)) {
+        <button type="button" class="btn small res-btn" (click)="vault.open.set(t.id)">🎫 Ver mi reserva</button>
+      }
       <a class="btn small" [href]="t.url" target="_blank" rel="noopener">Abrir {{ t.urlLabel }} ↗</a>
       <textarea
         rows="2"

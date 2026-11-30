@@ -9,6 +9,7 @@ import { PHOTOS } from './data/photos.generated';
 import { AUDIO } from './data/audio';
 import { sentenceAt, splitSentences } from './core/audio-player';
 import { AUDIO_TRACKS } from './data/audio.generated';
+import { extractKey, Vault } from './core/vault';
 import { RESTAURANTS, SWEETS } from './data/food';
 import { distance } from './food/food';
 
@@ -230,5 +231,29 @@ describe('Audioguías, mapa y plan sin Pompeya', () => {
     await fixture.whenStable();
     expect(el.querySelector('.audio-sheet h2')?.textContent).toContain('Panteón');
     expect(el.querySelectorAll('.chapters button').length).toBe(AUDIO['Pantheon Roma'].chapters.length);
+  });
+
+  it('saca la clave de las reservas del enlace o de la clave sola', () => {
+    const k = 'A'.repeat(43);
+    expect(extractKey(`https://x.github.io/roma/#k=${k}`)).toBe(k);
+    expect(extractKey(`k=${k}`)).toBe(k);
+    expect(extractKey(k)).toBe(k);
+    expect(extractKey('plan')).toBeNull();
+  });
+
+  it('muestra «Mi reserva» y abre la ficha cuando hay reserva descifrada', async () => {
+    const fixture = TestBed.createComponent(App);
+    const vault = TestBed.inject(Vault);
+    vault.items.set({
+      pantheon: { status: 'ok', title: 'Panteón', when: 'Vie 18', code: 'TEST-123', lines: ['Llevad el DNI.'] },
+    });
+    await fixture.whenStable();
+    const el = fixture.nativeElement as HTMLElement;
+    el.querySelectorAll<HTMLButtonElement>('.day-chip')[1].click();
+    await fixture.whenStable();
+    el.querySelector<HTMLButtonElement>('.pill.res')!.click();
+    await fixture.whenStable();
+    expect(el.querySelector('.reservation-sheet h2')?.textContent).toContain('Panteón');
+    expect(el.querySelector('.res-code strong')?.textContent).toContain('TEST-123');
   });
 });

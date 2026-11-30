@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/c
 import { BUDGET_DEFAULTS, BudgetLine, GUIDE, PHRASES } from '../data/guide';
 import { TripState } from '../core/trip-state';
 import { AudioPlayer } from '../core/audio-player';
+import { Vault } from '../core/vault';
 import { AUDIO } from '../data/audio';
 import { DAYS } from '../data/days';
 import { AUDIO_MB } from '../data/audio.generated';
@@ -17,6 +18,11 @@ export class Guide {
   protected readonly phrases = PHRASES;
   protected readonly audio = inject(AudioPlayer);
   protected readonly sizeMb = AUDIO_MB;
+  protected readonly vault = inject(Vault);
+  protected readonly vaultList = computed(() =>
+    Object.entries(this.vault.items()).map(([id, r]) => ({ id, title: r.title, status: r.status })),
+  );
+  protected readonly vaultCount = computed(() => this.vaultList().length);
 
   constructor() {
     void this.audio.countOffline();

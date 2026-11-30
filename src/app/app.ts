@@ -7,6 +7,8 @@ import { Food } from './food/food';
 import { Stay } from './stay/stay';
 import { Guide } from './guide/guide';
 import { AudioSheet } from './audio/audio-sheet';
+import { ReservationSheet } from './reservation/reservation-sheet';
+import { Vault } from './core/vault';
 import { TICKETS } from './data/tickets';
 import { TripState, todayIso } from './core/trip-state';
 
@@ -27,18 +29,19 @@ function tabFromHash(): Tab {
 
 @Component({
   selector: 'app-root',
-  imports: [Plan, Tickets, Food, Stay, Guide, AudioSheet],
+  imports: [Plan, Tickets, Food, Stay, Guide, AudioSheet, ReservationSheet],
   templateUrl: './app.html',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class App {
   private readonly state = inject(TripState);
+  private readonly vault = inject(Vault);
   protected readonly tabs = TABS;
   protected readonly tab = signal<Tab>(tabFromHash());
   protected readonly updateReady = signal(false);
 
   protected readonly pending = computed(
-    () => TICKETS.filter((t) => t.urgency === 'ya' && !this.state.bought().includes(t.id)).length,
+    () => TICKETS.filter((t) => t.urgency === 'ya' && !this.state.bought().includes(t.id) && this.vault.item(t.id)?.status !== 'ok').length,
   );
 
   protected readonly countdown = computed(() => {

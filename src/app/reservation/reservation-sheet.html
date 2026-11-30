@@ -1,0 +1,42 @@
+@if (vault.current(); as r) {
+  <div class="sheet-backdrop" (click)="close()"></div>
+  <section class="audio-sheet reservation-sheet" role="dialog" aria-modal="true" [attr.aria-label]="'Reserva: ' + r.title">
+    <header class="sheet-head">
+      <div>
+        <p class="eyebrow">🎫 {{ r.status === 'ok' ? 'Reserva confirmada' : 'Pendiente de confirmar' }}</p>
+        <h2>{{ r.title }}</h2>
+        <p class="res-when">{{ r.when }}</p>
+      </div>
+      <button type="button" class="icon-btn" (click)="close()" aria-label="Cerrar">✕</button>
+    </header>
+
+    <div class="res-body">
+      @if (r.warn) {
+        <p class="warn-box">⚠ {{ r.warn }}</p>
+      }
+      <button type="button" class="res-code" (click)="copy(r.code)" aria-label="Copiar código">
+        <span class="muted">Código</span>
+        <strong>{{ r.code }}</strong>
+        <small>{{ copied() ? '✓ Copiado' : 'Tocar para copiar' }}</small>
+      </button>
+      <ul class="res-lines">
+        @for (l of r.lines; track $index) {
+          <li>{{ l }}</li>
+        }
+      </ul>
+      @if (r.pages?.length) {
+        <p class="muted res-hint">Enseñad el QR en la puerta. Toca una página para verla en grande y sube el brillo.</p>
+        @for (p of r.pages; track p) {
+          <app-vault-image [page]="p" [alt]="r.title + ', página ' + ($index + 1)" />
+        }
+      }
+      @if (r.links?.length) {
+        <div class="res-links">
+          @for (l of r.links; track l.url) {
+            <a class="btn small" [href]="l.url" target="_blank" rel="noopener">{{ l.label }} ↗</a>
+          }
+        </div>
+      }
+    </div>
+  </section>
+}

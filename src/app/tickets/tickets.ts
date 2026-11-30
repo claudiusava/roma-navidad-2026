@@ -2,6 +2,7 @@ import { ChangeDetectionStrategy, Component, computed, inject } from '@angular/c
 import { TICKETS } from '../data/tickets';
 import { Ticket, Urgency } from '../data/types';
 import { TripState } from '../core/trip-state';
+import { Vault } from '../core/vault';
 
 const GROUPS: { urgency: Urgency; title: string; hint: string }[] = [
   { urgency: 'ya', title: '🔴 Comprar ya', hint: 'Se agotan o suben de precio.' },
@@ -16,6 +17,7 @@ const GROUPS: { urgency: Urgency; title: string; hint: string }[] = [
 })
 export class Tickets {
   protected readonly state = inject(TripState);
+  protected readonly vault = inject(Vault);
   protected readonly groups = GROUPS.map((g) => ({
     ...g,
     tickets: TICKETS.filter((t) => t.urgency === g.urgency),
@@ -24,11 +26,11 @@ export class Tickets {
   private readonly toBuy = TICKETS.filter((t) => t.urgency !== 'alli');
   protected readonly total = this.toBuy.length;
   protected readonly boughtCount = computed(
-    () => this.toBuy.filter((t) => this.state.bought().includes(t.id)).length,
+    () => this.toBuy.filter((t) => this.isBought(t)).length,
   );
 
   protected isBought(t: Ticket): boolean {
-    return this.state.bought().includes(t.id);
+    return this.state.bought().includes(t.id) || this.vault.item(t.id)?.status === 'ok';
   }
 
   protected note(t: Ticket): string {

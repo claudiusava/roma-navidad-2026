@@ -46,3 +46,6 @@ Thumbs.db
 
 # Configuración local de Claude
 /.claude/
+
+# Reservas personales (nunca al repo público)
+/secret/
