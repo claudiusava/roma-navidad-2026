@@ -12,7 +12,7 @@ export const TICKETS: Ticket[] = [
     url: 'https://tickets.museivaticani.va/',
     urlLabel: 'tickets.museivaticani.va',
     notes:
-      'Solo en la web oficial (cuidado con las webs que la imitan). Cerrado los domingos y el 25 y 26 de diciembre. Nombre de cada uno en la reserva.',
+      'Opción «Museos Vaticanos – Entradas», 2 × entrada general, sin audioguía (la tenéis en la app). Nombres como en el DNI: no se pueden cambiar ni nombre, ni hora, ni devolver. El día: entrada digital + DNI, fila de reservas a la DERECHA de la puerta principal.',
   },
   {
     id: 'coliseo',
