@@ -209,10 +209,10 @@ export const DAYS: Day[] = [
         kind: 'food',
       },
       {
-        time: '08:00',
-        title: 'Museos Vaticanos y Capilla Sixtina',
+        time: '08:30',
+        title: 'Museos Vaticanos y Capilla Sixtina (visita guiada)',
         detail:
-          'Primera hora = menos gente. Pío-Clementino, Galería de los Mapas, Estancias de Rafael y, al final, la Capilla Sixtina (sin fotos). Unas 3,5 h. Llevad puesta la audioguía.',
+          'Visita guiada oficial en español (las entradas sueltas estaban agotadas). Llegad hacia las 8:10 a la fila de reservas, a la derecha de la entrada. Unas 2 h con guía: Pío-Clementino, Galería de los Mapas, Estancias de Rafael y la Capilla Sixtina (sin fotos). Si después os dejan seguir por libre, tenéis la audioguía de la app.',
         kind: 'visit',
         place: 'Musei Vaticani',
         ticket: 'vaticano',

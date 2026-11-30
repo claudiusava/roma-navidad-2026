@@ -4,15 +4,15 @@ import { Ticket } from './types';
 export const TICKETS: Ticket[] = [
   {
     id: 'vaticano',
-    name: 'Museos Vaticanos + Capilla Sixtina',
-    when: 'Sáb 19 · 08:00',
-    price: '≈ 25 € pp online (20 € + 5 € de reserva)',
+    name: 'Museos Vaticanos + Capilla Sixtina (visita guiada)',
+    when: 'Sáb 19 · 08:30',
+    price: '40 € pp (entrada + reserva + guía + auriculares)',
     urgency: 'ya',
     deadline: 'Comprar YA. Los turnos de primera hora de diciembre se agotan.',
     url: 'https://tickets.museivaticani.va/',
     urlLabel: 'tickets.museivaticani.va',
     notes:
-      'Opción «Museos Vaticanos – Entradas», 2 × entrada general, sin audioguía (la tenéis en la app). Nombres como en el DNI: no se pueden cambiar ni nombre, ni hora, ni devolver. El día: entrada digital + DNI, fila de reservas a la DERECHA de la puerta principal.',
+      'Las entradas sueltas estaban agotadas el 18, 19 y 21: se coge «Visite Guidate Singoli Musei» en español, 8:30. Nombres como en el DNI: no se pueden cambiar ni devolver. El día: entrada digital + DNI, fila de reservas a la DERECHA de la puerta principal.',
   },
   {
     id: 'coliseo',
