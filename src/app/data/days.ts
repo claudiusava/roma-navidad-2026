@@ -107,49 +107,55 @@ export const DAYS: Day[] = [
         time: '13:00',
         title: 'Plaza de San Pedro: árbol y belén',
         detail:
-          'El tour termina aquí. Bajo la columnata suele haber una exposición gratuita de belenes de todo el mundo.',
+          'El tour termina aquí. Un vistazo rápido al árbol y al belén (lo veréis con calma al salir de la cúpula) y a comer, que a las 13:35 hay que estar en la Necrópolis.',
         kind: 'xmas',
         place: 'Piazza San Pietro',
       },
       {
-        time: '13:30',
-        title: 'Comida en Prati',
-        detail: 'Barato y bueno, a 5–10 minutos: Pastasciutta (pasta fresca, unos 8 €) o Trapizzino.',
+        time: '13:05',
+        title: 'Comida rápida en Prati',
+        detail: 'A 5 minutos: Pastasciutta (pasta fresca, unos 8 €, se pide en barra) o Trapizzino. Sin sobremesa: a las 13:30 salid hacia el punto de encuentro.',
         kind: 'food',
         place: 'Pastasciutta Roma Prati',
+      },
+      {
+        time: '13:35',
+        title: 'Punto de encuentro de la Necrópolis',
+        detail:
+          'Piden estar 20 minutos antes y no dejan pasar a los que llegan tarde. Se entra SOLO por Via Paolo VI: lado izquierdo de la columnata mirando a la Basílica. Pasáis el control de la policía italiana y vais al paso que vigila la Guardia Suiza. Enseñad el QR (🎫 Mi reserva) y el DNI.',
+        kind: 'move',
       },
       {
         time: '14:00',
         title: 'Necrópolis vaticana: la tumba de San Pedro',
         detail:
-          'Recomendación de tu madre. Solo si conseguís plaza: grupos de 12 con guía, 1,5 h, bajando hasta la tumba del apóstol bajo el altar. Si os dan esta hora, comed algo rápido antes. Termina dentro de la basílica, así que la visita sigue sin otra cola; la cúpula, solo si llegáis antes de que cierre.',
+          'Recomendación de tu madre. Grupo de unas 12 personas con guía, 1 hora, bajando hasta la tumba del apóstol bajo el altar. Prohibido entrar con mochilas, bolsos grandes o cámaras (el móvil sí): id ligeros ese día. Hombros cubiertos y pantalón largo o hasta la rodilla. Termina dentro de la Basílica, sin otra cola.',
         kind: 'visit',
         place: 'Necropoli Vaticana',
         ticket: 'scavi',
-        optional: true,
       },
       {
-        time: '14:30',
+        time: '15:00',
         title: 'Basílica de San Pedro',
         detail:
-          'Gratis, con control de seguridad (20–45 min de cola). Hombros y rodillas cubiertos.',
+          'Salís de la Necrópolis ya dentro, así que os ahorráis la cola de seguridad. La Piedad de Miguel Ángel está a la derecha de la entrada.',
         kind: 'visit',
         place: 'Basilica di San Pietro',
       },
       {
-        time: '15:15',
+        time: '15:30',
         title: 'Subida a la cúpula',
         detail:
-          '551 escalones, o ascensor y 320. La mejor vista de Roma. Se paga allí; calculad 1 h. En invierno cierra pronto.',
+          '551 escalones, o ascensor y 320. La mejor vista de Roma. Se paga allí; calculad 1 h. En invierno cierra pronto: no lo dejéis para más tarde.',
         kind: 'visit',
         place: 'Cupola di San Pietro',
         ticket: 'cupula',
       },
       {
-        time: '16:20',
+        time: '16:40',
         title: 'Castel Sant’Angelo y su terraza al atardecer',
         detail:
-          'A 10 minutos por Via della Conciliazione. Subid primero a la terraza del Ángel para ver la puesta de sol (16:40) y luego recorred el interior. Abre hasta las 19:30.',
+          'A 10 minutos por Via della Conciliazione. Subid directos a la terraza del Ángel: el sol se pone hacia las 16:40 y pillaréis los últimos colores. Luego, el interior. Abre hasta las 19:30.',
         kind: 'visit',
         place: "Castel Sant'Angelo",
         ticket: 'castel',

@@ -129,15 +129,15 @@ export const TICKETS: Ticket[] = [
   {
     id: 'scavi',
     name: 'Necrópolis vaticana (Scavi): tumba de San Pedro',
-    when: 'Vie 18 · pedid 14:00–15:00 (marcad «fecha flexible»)',
-    price: '≈ 20 € pp, guía incluida',
+    when: 'Vie 18 · 14:00–15:00 (estad a las 13:35 en Via Paolo VI)',
+    price: '20 € pp, guía incluida (pagado)',
     urgency: 'ya',
     deadline:
-      'Pedidlo HOY: las plazas suelen agotarse con meses de antelación. Solo en la web oficial: se envía una solicitud con varias fechas, os contestan por email con la hora y un enlace de pago.',
+      'Confirmada y pagada. El QR está en «Mi reserva».',
     url: 'https://visite.basilicasanpietro.va/it/booking/necropolivaticana',
     urlLabel: 'Solicitud oficial',
     notes:
-      'Pedid la visita en español. Grupos de 12, 1,5 h. No reembolsable. Desconfiad de reventas: la oficial solo se pide ahí. Si no hay plaza, no pasa nada: las Grutas Vaticanas (gratis, dentro de la basílica) enseñan las tumbas de los papas.',
+      'En español, grupos de unas 12 personas, 1 h. Sin mochilas, bolsos grandes ni cámaras. Hombros cubiertos y pantalón largo o hasta la rodilla. DNI obligatorio.',
   },
   {
     id: 'cupula',
