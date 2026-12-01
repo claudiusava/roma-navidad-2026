@@ -10,6 +10,8 @@ export interface Step {
   /** Entrada asociada (id de TICKETS). */
   ticket?: string;
   optional?: boolean;
+  /** Reserva cifrada sin entrada asociada (id del vault, p. ej. el hotel). */
+  res?: string;
 }
 
 export interface Day {

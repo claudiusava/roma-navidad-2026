@@ -54,7 +54,7 @@
               </button>
             </div>
             <p>{{ s.detail }}</p>
-            @if (s.place || s.ticket) {
+            @if (s.place || s.ticket || vault.has(s.res)) {
               <div class="step-actions">
                 @if (audio.has(s.place)) {
                   <button type="button" class="pill audio" (click)="audio.open(s.place!)">🎧 Audioguía</button>
@@ -64,7 +64,9 @@
                 } @else if (s.place) {
                   <a class="pill" [href]="googlePhotos(s.place)" target="_blank" rel="noopener">📷 Fotos ↗</a>
                 }
-                @if (vault.has(s.ticket)) {
+                @if (vault.has(s.res)) {
+                  <button type="button" class="pill res" (click)="vault.open.set(s.res!)">🏨 Nuestro hotel</button>
+                } @else if (vault.has(s.ticket)) {
                   <button type="button" class="pill res" (click)="vault.open.set(s.ticket!)">🎫 Mi reserva</button>
                 } @else if (s.ticket) {
                   <button

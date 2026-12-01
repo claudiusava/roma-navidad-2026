@@ -18,22 +18,32 @@ export const DAYS: Day[] = [
       },
       {
         time: '22:50',
-        title: 'Cómo llegar: elegid según el alojamiento',
+        title: 'Leonardo Express a Termini',
         detail:
-          'Opción barata: Leonardo Express a Termini, 14 € por persona (28 € los dos) y 32 min; suele haber trenes hacia las 23:23 y a veces más tarde. Comprobad los horarios de vuestra fecha en la app de Trenitalia. Ojo: el jueves el metro cierra a las 23:30, así que desde Termini hay que ir andando o en un taxi corto (10–15 €). Opción más barata todavía: bus nocturno (Cotral, SIT o TAM) por 5–7 € por persona, pero tarda alrededor de 1 h. Opción cómoda: taxi oficial blanco con tarifa fija de 55 € por coche, puerta a puerta, si el alojamiento está dentro de las Murallas Aurelianas.',
+          'El hotel está a 5 minutos andando de Termini, así que tren directo: 14 € por persona, 32 minutos, sin paradas. El último suele salir hacia las 23:23: comprobad el horario de vuestra fecha en la app de Trenitalia y comprad allí el billete o pasad la tarjeta contactless por el torno (un billete por tarjeta). Si el vuelo se retrasa y lo perdéis: taxi oficial blanco, 55 € fijos hasta el hotel (está dentro de las Murallas).',
         kind: 'move',
         place: 'Fiumicino Aeroporto stazione',
       },
       {
-        time: '00:00',
-        title: 'Llegada y a dormir',
-        detail: 'Mañana el día empieza a las 8:30. Dejad la ropa preparada.',
+        time: '23:55',
+        title: 'Termini → hotel andando',
+        detail:
+          'Unos 5–7 minutos. Salid por el lado de Via Giolitti y caminad por calles principales. A esta hora el metro ya ha cerrado, pero no hace falta.',
+        kind: 'move',
+        place: 'Roma Termini',
+      },
+      {
+        time: '00:05',
+        title: 'Check-in y a dormir',
+        detail:
+          'Llegáis casi a medianoche: avisad antes al hotel de la llegada tardía. Mañana el día empieza a las 8:30; dejad la ropa preparada.',
         kind: 'sleep',
+        res: 'hotel',
       },
     ],
     tips: [
-      'Regla rápida: si el alojamiento está a menos de 15 min andando de Termini, Leonardo Express y a pie (ahorráis unos 27 €). Si no, el taxi de 55 € compensa: el Leonardo más un taxi desde Termini sale a unos 40 € y llegáis más tarde.',
-      'El billete del Leonardo se compra en la app de Trenitalia o en las máquinas de la estación del aeropuerto. Si pasáis una tarjeta contactless por el torno, es un billete por tarjeta.',
+      'Tren mejor que taxi: el Leonardo para los dos son 28 € y deja a 5 minutos del hotel; el taxi son 55 €. El taxi solo compensa si el vuelo llega tarde y ya no hay tren.',
+      'Tasa turística: en un 2 estrellas, unos 5 € por persona y noche (unos 50 € los dos por las 5 noches). Se paga en el hotel, a menudo en efectivo.',
     ],
   },
   {
@@ -597,7 +607,7 @@ export const DAYS: Day[] = [
         time: '06:15',
         title: 'Al aeropuerto',
         detail:
-          'Si estáis cerca de Termini: Leonardo Express (14 € por persona, 32 min, sale cada 15–30 min desde primera hora; el metro abre a las 5:30). Si no: taxi pedido la noche anterior por app (FreeNow o itTaxi), 55 € fijos desde dentro de las Murallas.',
+          '5–7 minutos andando a Termini y Leonardo Express (14 € por persona, 32 min; los primeros salen hacia las 5:35 y luego cada 15 minutos). Coged uno de 6:20–6:35. Si algo falla, taxi en la parada de Termini: 55 € fijos. Dejad pagada la tasa turística la noche antes.',
         kind: 'move',
         place: 'Roma Termini',
       },

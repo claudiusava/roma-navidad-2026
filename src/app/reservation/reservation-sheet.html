@@ -14,11 +14,13 @@
       @if (r.warn) {
         <p class="warn-box">⚠ {{ r.warn }}</p>
       }
-      <button type="button" class="res-code" (click)="copy(r.code)" aria-label="Copiar código">
-        <span class="muted">Código</span>
-        <strong>{{ r.code }}</strong>
-        <small>{{ copied() ? '✓ Copiado' : 'Tocar para copiar' }}</small>
-      </button>
+      @if (r.code) {
+        <button type="button" class="res-code" (click)="copy(r.code)" aria-label="Copiar código">
+          <span class="muted">Código</span>
+          <strong>{{ r.code }}</strong>
+          <small>{{ copied() ? '✓ Copiado' : 'Tocar para copiar' }}</small>
+        </button>
+      }
       <ul class="res-lines">
         @for (l of r.lines; track $index) {
           <li>{{ l }}</li>

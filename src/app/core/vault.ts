@@ -9,7 +9,7 @@ export interface VaultItem {
   status: 'ok' | 'pending';
   title: string;
   when: string;
-  code: string;
+  code?: string;
   warn?: string;
   lines: string[];
   /** Páginas de las entradas en imagen (vault/<página>.bin). */
