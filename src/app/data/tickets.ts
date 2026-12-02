@@ -66,7 +66,7 @@ export const TICKETS: Ticket[] = [
     when: 'Dom 20 · 13:00',
     price: '≈ 30–35 € pp',
     urgency: 'pronto',
-    deadline: 'Solo por teléfono: +39 06 679 8643 (la reserva online ya no funciona). Es pequeña y el domingo se llena.',
+    deadline: 'Reservada por teléfono, a nombre de Sava. Mesa dentro, en la «saletta».',
     url: 'tel:+39066798643',
     urlLabel: 'Llamar',
     notes: 'Si no hay mesa: Ce Stamo a Pensà o Trattoria Luzzi, sin reserva.',

@@ -406,7 +406,7 @@ export const DAYS: Day[] = [
         time: '13:00',
         title: 'Comida: La Taverna dei Fori Imperiali',
         detail:
-          'Trattoria familiar en Monti, muy querida por los romanos. Unos 30–35 € por persona. Se reserva solo por teléfono. Plan B: Ce Stamo a Pensà o Luzzi.',
+          'Trattoria familiar en Monti, muy querida por los romanos. Unos 30–35 € por persona. Mesa reservada dentro, en la «saletta». Pedid la cuenta hacia las 14:00: el Coliseo está a 10 minutos.',
         kind: 'food',
         place: 'La Taverna dei Fori Imperiali',
         ticket: 'taverna',
