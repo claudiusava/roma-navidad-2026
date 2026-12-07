@@ -107,7 +107,7 @@ export const TICKETS: Ticket[] = [
   {
     id: 'castel',
     name: 'Castel Sant’Angelo',
-    when: 'Vie 18 · 16:10',
+    when: 'Vie 18 · 16:40',
     price: '≈ 16 € pp',
     urgency: 'pronto',
     deadline: 'Opcional comprarla antes, pero así os evitáis la cola.',
@@ -142,7 +142,7 @@ export const TICKETS: Ticket[] = [
   {
     id: 'cupula',
     name: 'Cúpula de San Pedro',
-    when: 'Vie 18 · 15:00',
+    when: 'Vie 18 · 15:30',
     price: '≈ 10–17 € pp (a pie / con ascensor)',
     urgency: 'alli',
     deadline: 'Se paga allí mismo, a la derecha de la basílica.',
