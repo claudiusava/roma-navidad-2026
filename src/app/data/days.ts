@@ -36,14 +36,14 @@ export const DAYS: Day[] = [
         time: '00:05',
         title: 'Check-in y a dormir',
         detail:
-          'Llegáis casi a medianoche: avisad antes al hotel de la llegada tardía. Mañana el día empieza a las 8:30; dejad la ropa preparada.',
+          'El check-in normal acaba a las 20:00: tened acordado con el alojamiento cómo entrar a medianoche (timbre «Walker Rooms»). Mañana el día empieza a las 8:30; dejad la ropa preparada.',
         kind: 'sleep',
         res: 'hotel',
       },
     ],
     tips: [
       'Tren mejor que taxi: el Leonardo para los dos son 28 € y deja a 5 minutos del hotel; el taxi son 55 €. El taxi solo compensa si el vuelo llega tarde y ya no hay tren.',
-      'Tasa turística: en un 2 estrellas, unos 5 € por persona y noche (unos 50 € los dos por las 5 noches). Se paga en el hotel, a menudo en efectivo.',
+      'Tasa turística: unos 5–6 € por persona y noche (50–60 € los dos por las 5 noches). Se paga en el alojamiento, y en este con tarjeta: no aceptan efectivo.',
     ],
   },
   {
