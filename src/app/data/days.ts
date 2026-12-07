@@ -36,7 +36,7 @@ export const DAYS: Day[] = [
         time: '00:05',
         title: 'Check-in y a dormir',
         detail:
-          'El check-in normal acaba a las 20:00: tened acordado con el alojamiento cómo entrar a medianoche (timbre «Walker Rooms»). Mañana el día empieza a las 8:30; dejad la ropa preparada.',
+          'El check-in normal acaba a las 20:00: tened acordado con el alojamiento cómo entrar a medianoche. Mañana el día empieza a las 8:30; dejad la ropa preparada.',
         kind: 'sleep',
         res: 'hotel',
       },
